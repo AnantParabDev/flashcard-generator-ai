@@ -1,0 +1,6 @@
+{
+  "name": "FlashFocus",
+  "description": "An offline-first, bento-inspired flashcard generator powered by local Ollama AI models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
